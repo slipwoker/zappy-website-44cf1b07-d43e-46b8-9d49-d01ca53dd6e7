@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ourbudget-44cf1b07.zappy5.app/sitemap.xml

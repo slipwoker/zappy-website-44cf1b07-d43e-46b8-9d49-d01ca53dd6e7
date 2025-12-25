@@ -1,0 +1,57 @@
+# OurBudget — Generative Engine Optimization Map
+
+> A פיננסים אישיים וניהול תקציב business.
+
+---
+
+## Pages
+
+### דף הבית
+https://ourbudget-44cf1b07.zappy5.app
+OurBudget - אפליקציה לניהול הוצאות משותף בין חברים ושותפים לדירה. פתרון חכם לחלוקת הוצאות וניהול תקציב משק בית משותף.
+
+### תכונות
+https://ourbudget-44cf1b07.zappy5.app/features
+גלו את התכונות החכמות של OurBudget - אפליקציה לניהול הוצאות משותף עם חלוקה אוטומטית, תזכורות תשלום ודוחות פיננסיים מפורטים.
+
+### אודות
+https://ourbudget-44cf1b07.zappy5.app/about
+למדו על OurBudget - האפליקציה לניהול הוצאות משותף שנוצרה מתוך צורך אמיתי. הסיפור שלנו, החזון והמחויבות לפתרון ניהול תקציב משק בית משותף.
+
+### צור קשר
+https://ourbudget-44cf1b07.zappy5.app/contact
+יש לכם שאלות על OurBudget? רוצים להתחיל לנהל הוצאות משותפות? צרו איתנו קשר ונשמח לעזור לכם עם אפליקציה לניהול הוצאות משותף.
+
+## Legal & Policy
+
+### Privacy Policy
+https://ourbudget-44cf1b07.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://ourbudget-44cf1b07.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://ourbudget-44cf1b07.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About OurBudget
+OurBudget is a business in the פיננסים אישיים וניהול תקציב industry.
+
+## Target Audience
+אני ועוד כמה חברים - שימוש פרטי קבוצתי
+
+## Industry
+פיננסים אישיים וניהול תקציב
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://ourbudget-44cf1b07.zappy5.app/sitemap.xml
+- **Robots.txt**: https://ourbudget-44cf1b07.zappy5.app/robots.txt
